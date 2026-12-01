@@ -10,7 +10,7 @@ it's the classic game we all know. two players, a 3×3 board, and one goal: get 
 
 ## why did i make this?
 
-i wanted to challenge myself to recreate tic-tac-toe from scratch instead of just playing it.
+**i wanted to challenge myself to recreate tic-tac-toe from scratch instead of just playing it.**
 
 nothing too complicated, just a small project to experiment with HTML, CSS and JavaScript, understand how game logic works, and have some fun along the way.
 
