@@ -33,6 +33,7 @@ you probably already know how to play it, but hey, why not give it a try? :D
 ## play it here !!
 
 [**PLAY TIC-TAC-TOE →**](https://he-manxcodes22.github.io/TIC-TAC-TOE/)
+https://he-manxcodes22.github.io/TIC-TAC-TOE/
 
 no installation, no setup, no complicated stuff. just open the link and play!
 
